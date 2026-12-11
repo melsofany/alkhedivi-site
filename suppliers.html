@@ -138,7 +138,7 @@
     <div class="form-card">
       <span class="sec-label" data-t="suppliers.form_label">نموذج تسجيل الموردين</span>
       <h2 style="font-size:24px;margin-bottom:8px" data-t="suppliers.form_h2">بيانات الشركة</h2>
-      <p style="font-size:15px;color:var(--body);margin-bottom:18px" data-t="suppliers.form_p">املأ البيانات وابعت على واتساب، أو ابعت نفس البيانات على الإيميل. البيانات اللي كتبتها بتفضل في النموذج لو اخترت الإيميل.</p>
+      <p style="font-size:15px;color:var(--body);margin-bottom:18px" data-t="suppliers.form_p">املأ البيانات وهنراجعها ونرد عليك. البيانات بتروح للشركة على طول ومش بتتنشر في أي مكان.</p>
       <form id="supplierForm" novalidate>
         <div class="field">
           <label for="scompany" data-t="suppliers.fld_company">اسم الشركة</label>
@@ -180,9 +180,9 @@
           <label for="sproducts" data-t="suppliers.fld_products">المنتجات أو الخدمات اللي بتوفّرها</label>
           <textarea id="sproducts" name="products" data-tp="suppliers.fld_products_ph" placeholder="اكتب البنود أو الخدمات بشكل مختصر" required></textarea>
         </div>
-        <button class="btn btn-primary" type="submit" style="width:100%" data-t="suppliers.submit_wa">ابعت البيانات على واتساب</button>
-        <a class="btn btn-outline" id="supplierMail" href="mailto:info@alkhedivi.com" style="width:100%;margin-top:10px;justify-content:center" data-t="suppliers.submit_mail">أو ابعت نفس البيانات على الإيميل</a>
-        <p class="form-note" data-t="suppliers.form_note">البيانات بتوصل للشركة على طول، ومش بتتنشر في أي مكان.</p>
+        <button class="btn btn-primary" type="submit" id="supplierSubmit" style="width:100%" data-t="suppliers.submit_register">سجّل كمورد</button>
+        <a class="btn btn-outline" id="supplierWa" href="https://wa.me/20109888170" target="_blank" rel="noopener" style="width:100%;margin-top:10px;justify-content:center" data-t="suppliers.submit_wa_secondary">أو كلّمنا على واتساب</a>
+        <p class="form-note"><span data-t="suppliers.form_note">البيانات بتوصل للشركة على طول، ومش بتتنشر في أي مكان.</span> <span data-t="suppliers.form_note_mail">لو حابب تبعتها بالإيميل:</span> <a id="supplierMail" href="mailto:info@alkhedivi.com" style="color:var(--navy);font-weight:700">info@alkhedivi.com</a></p>
         <div class="form-ok" id="supplierOk"></div>
       </form>
       <p class="form-note" style="margin-top:16px"><span data-t="suppliers.alt">أو كلّمنا مباشرة</span>: <a href="tel:+20109888170" dir="ltr" style="color:var(--navy);font-weight:700">+20 109 888 170</a></p>
