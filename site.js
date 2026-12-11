@@ -133,7 +133,7 @@ window.KHEDIVE_EN = {
 "about.f_addr": "Address",
 "about.f_addr_v": "Saad Zaghloul Street, next to Amr Ibn Al-Aas Mosque, Marsa Matruh, Egypt",
 "about.f_phone": "Phone",
-"about.f_phone_v": "+20109888170",
+"about.f_phone_v": "+201098888170",
 "about.v_label": "How we work",
 "about.v_h2": "Three rules that do not change",
 "about.v1_t": "One partner for coordinated supply",
@@ -290,8 +290,8 @@ window.KHEDIVE_EN = {
 "brand.activity_ar": "Building construction"
 };
 window.KHEDIVE_CFG = {
-"phone": "+20109888170",
-"wa": "20109888170",
+"phone": "+201098888170",
+"wa": "201098888170",
 "email": "info@alkhedivi.com",
 "supplierRequired": {
 "ar": "اكتب اسم الشركة ورقم الموبايل على الأقل.",
