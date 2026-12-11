@@ -137,54 +137,11 @@
   <div class="wrap" style="max-width:760px">
     <div class="form-card">
       <span class="sec-label" data-t="suppliers.form_label">نموذج تسجيل الموردين</span>
-      <h2 style="font-size:24px;margin-bottom:8px" data-t="suppliers.form_h2">بيانات الشركة</h2>
-      <p style="font-size:15px;color:var(--body);margin-bottom:18px" data-t="suppliers.form_p">املأ البيانات وهنراجعها ونرد عليك. البيانات بتروح للشركة على طول ومش بتتنشر في أي مكان.</p>
-      <form id="supplierForm" novalidate>
-        <div class="field">
-          <label for="scompany" data-t="suppliers.fld_company">اسم الشركة</label>
-          <input id="scompany" name="company" type="text" autocomplete="organization" data-tp="suppliers.fld_company_ph" placeholder="الاسم المسجل للشركة" required>
-        </div>
-        <div class="field">
-          <label for="scat" data-t="suppliers.fld_category">النشاط / التصنيف</label>
-          <select id="scat" name="category"><option value="0" data-t="suppliers.cat_l">أنظمة ومعدات التكييف والتبريد</option><option value="1" data-t="suppliers.cat_l">معدات المطابخ التجارية والفندقية</option><option value="2" data-t="suppliers.cat_l">المستلزمات الكهربائية والميكانيكية وقطع الغيار</option><option value="3" data-t="suppliers.cat_l">المعدات الصناعية وقطع الغيار</option><option value="4" data-t="suppliers.cat_l">معدات ومستلزمات مكافحة الحريق</option><option value="5" data-t="suppliers.cat_l">مواد البناء ومستلزمات التشغيل</option><option value="6" data-t="suppliers.cat_l">أي بند آخر تحتاجه السوق</option></select>
-        </div>
-        <div class="field">
-          <label for="sother" data-t="suppliers.fld_other">لو التصنيف مش في القائمة، اكتبه</label>
-          <input id="sother" name="other" type="text">
-        </div>
-        <div class="field">
-          <label for="sperson" data-t="suppliers.fld_person">الشخص المسؤول</label>
-          <input id="sperson" name="person" type="text" autocomplete="name" data-tp="suppliers.fld_person_ph" placeholder="الاسم ووظيفته" required>
-        </div>
-        <div class="field">
-          <label for="sphone" data-t="suppliers.fld_phone">رقم الموبايل</label>
-          <input id="sphone" name="phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" data-tp="suppliers.fld_phone_ph" placeholder="01xxxxxxxxx" required>
-        </div>
-        <div class="field">
-          <label for="semail" data-t="suppliers.fld_email">البريد الإلكتروني</label>
-          <input id="semail" name="email" type="email" dir="ltr" autocomplete="email" data-tp="suppliers.fld_email_ph" placeholder="name@company.com">
-        </div>
-        <div class="field">
-          <label for="scity" data-t="suppliers.fld_city">المدينة</label>
-          <input id="scity" name="city" type="text" autocomplete="address-level2" data-tp="suppliers.fld_city_ph" placeholder="مرسي مطروح" required>
-        </div>
-        <div class="field">
-          <label for="scr" data-t="suppliers.fld_cr">رقم السجل التجاري</label>
-          <input id="scr" name="cr" type="text" inputmode="numeric" dir="ltr">
-        </div>
-        <div class="field">
-          <label for="stax" data-t="suppliers.fld_tax">رقم البطاقة الضريبية</label>
-          <input id="stax" name="tax" type="text" inputmode="numeric" dir="ltr">
-        </div>
-        <div class="field">
-          <label for="sproducts" data-t="suppliers.fld_products">المنتجات أو الخدمات اللي بتوفّرها</label>
-          <textarea id="sproducts" name="products" data-tp="suppliers.fld_products_ph" placeholder="اكتب البنود أو الخدمات بشكل مختصر" required></textarea>
-        </div>
-        <button class="btn btn-primary" type="submit" id="supplierSubmit" style="width:100%" data-t="suppliers.submit_register">سجّل كمورد</button>
-        <a class="btn btn-outline" id="supplierWa" href="https://wa.me/20109888170" target="_blank" rel="noopener" style="width:100%;margin-top:10px;justify-content:center" data-t="suppliers.submit_wa_secondary">أو كلّمنا على واتساب</a>
-        <p class="form-note"><span data-t="suppliers.form_note">البيانات بتوصل للشركة على طول، ومش بتتنشر في أي مكان.</span> <span data-t="suppliers.form_note_mail">لو حابب تبعتها بالإيميل:</span> <a id="supplierMail" href="mailto:info@alkhedivi.com" style="color:var(--navy);font-weight:700">info@alkhedivi.com</a></p>
-        <div class="form-ok" id="supplierOk"></div>
-      </form>
+      <h2 style="font-size:24px;margin-bottom:8px" data-t="suppliers.form_h2">التسجيل من بوابة الموردين</h2>
+      <p style="font-size:15px;color:var(--body);margin-bottom:18px" data-t="suppliers.form_p">أربع خطوات: بيانات الشركة، البيانات البنكية، التصنيفات، والمستندات. هنراجع الملف ونرد عليك.</p>
+      <a class="btn btn-primary" href="https://elkhedive-supplier-portal.onrender.com" style="width:100%;justify-content:center" data-t="suppliers.submit_register">سجّل كمورد</a>
+      <a class="btn btn-outline" id="supplierWa" href="https://wa.me/20109888170" target="_blank" rel="noopener" style="width:100%;margin-top:10px;justify-content:center" data-t="suppliers.submit_wa_secondary">أو كلّمنا على واتساب</a>
+      <p class="form-note"><span data-t="suppliers.form_note">التسجيل بيتم من بوابة الموردين: بيانات الشركة والحساب البنكي والمستندات في مكان واحد، ومش بتتنشر في أي مكان.</span> <span data-t="suppliers.form_note_mail">لو حابب تبعتها بالإيميل:</span> <a id="supplierMail" href="mailto:info@alkhedivi.com" style="color:var(--navy);font-weight:700">info@alkhedivi.com</a></p>
       <p class="form-note" style="margin-top:16px"><span data-t="suppliers.alt">أو كلّمنا مباشرة</span>: <a href="tel:+20109888170" dir="ltr" style="color:var(--navy);font-weight:700">+20 109 888 170</a></p>
     </div>
   </div>
