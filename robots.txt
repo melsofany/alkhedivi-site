@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://melsofany.github.io/alkhedivi-site/sitemap.xml
