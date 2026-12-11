@@ -301,7 +301,7 @@ window.KHEDIVE_CFG = {
 "ar": "تمام، بنجهّز رسالة الواتساب ببياناتك. لو مفتحتش، استخدم زر الإيميل تحت.",
 "en": "Done, preparing your WhatsApp message. If it does not open, use the email button below."
 },
-"supplierApi": "https://alkhedivi-app.onrender.com",
+"supplierApi": "https://elkhedive-rfq.onrender.com",
 "supplierMsg": {
 "required": {
 "ar": "اكتب اسم الشركة، الشخص المسؤول، رقم الموبايل، والإيميل.",
@@ -456,7 +456,7 @@ window.KHEDIVE_CFG = {
   /* supplier registration form -> alkhedivi app public API */
   var sform = document.getElementById('supplierForm');
   if (sform) {
-    var API = CFG.supplierApi || 'https://alkhedivi-app.onrender.com';
+    var API = CFG.supplierApi || 'https://elkhedive-rfq.onrender.com';
     var MSGS = CFG.supplierMsg || {};
     var mailBtn = document.getElementById('supplierMail');
     var waBtn = document.getElementById('supplierWa');
