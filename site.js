@@ -279,7 +279,12 @@ window.KHEDIVE_EN = {
 "suppliers.form_note": "The details go straight to the company and are not published anywhere.",
 "suppliers.form_ok": "Done, preparing your WhatsApp message. If it does not open, use the email button below.",
 "suppliers.form_err": "Fill in at least the company name and mobile number.",
-"suppliers.alt": "Or call us directly"
+"suppliers.alt": "Or call us directly",
+"brand.tagline_ar": "General Supplies & Contracting",
+"brand.address_ar": "Saad Zaghloul Street, next to Amr Ibn Al-Aas Mosque, Marsa Matruh, Egypt",
+"brand.legal_form_ar": "Simple limited partnership (Tawsiya Basita)",
+"brand.city_ar": "Marsa Matruh",
+"brand.activity_ar": "Building construction"
 };
 window.KHEDIVE_CFG = {
 "phone": "+20109888170",
