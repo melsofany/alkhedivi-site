@@ -20,6 +20,7 @@ window.KHEDIVE_EN = {
 "ui.home_link": "Home",
 "ui.follow": "Follow us",
 "ui.nav_capabilities": "Capabilities",
+"ui.nav_suppliers": "Suppliers",
 "home.hero.eyebrow": "Supplies & contracting · Marsa Matruh and the North Coast",
 "home.hero.h1": "Supplies and contracting to clear standards, from quotation to delivery",
 "home.hero.lead": "AL-KHEDIVI is an Egyptian company supplying government, industrial, commercial and hospitality sectors, alongside contracting and construction works. We serve Marsa Matruh, the North Coast and clients across Egypt.",
@@ -59,12 +60,16 @@ window.KHEDIVE_EN = {
 "home.process.s3_d": "Supply or works start after agreement, with regular follow-up.",
 "home.process.s4_t": "Handover and review",
 "home.process.s4_d": "Delivery with a final review of what was supplied or built.",
-"home.projects.label": "Projects",
-"home.projects.h2": "We only show our own work",
-"home.projects.lead": "This section is reserved for the company's own projects. Photos and names go up once the client agrees, and we do not show work that is not ours.",
-"home.projects.btn": "See the projects section",
+"home.projects.label": "Capabilities",
+"home.projects.h2": "Scope of work and how an order runs",
+"home.projects.lead": "The items we build and supply, and the supply steps from request to receipt.",
+"home.projects.btn": "See capabilities",
 "home.cta.h2": "Have a project or a supply request?",
 "home.cta.p": "Send the supply request or project on WhatsApp or email, and we will reply with a quotation.",
+"home.supplier.label": "For suppliers",
+"home.supplier.h2": "Supplier? Register with us",
+"home.supplier.p": "If your company supplies products or services, send your details; we review them and get back to you.",
+"home.supplier.btn": "Register as a supplier",
 "services.hero.h1": "Our services",
 "services.hero.lead": "Two services: contracting and supplies. We carry out works, and supply whatever a client asks for through our partners and suppliers, from quotation to receipt.",
 "services.s1_label": "Service one · Supplies",
@@ -209,11 +214,85 @@ window.KHEDIVE_EN = {
 "capabilities.area_p": "The company is based in Marsa Matruh and works with clients on the North Coast and across Egypt.",
 "capabilities.gallery_label": "Our work",
 "capabilities.gallery_h2": "Work photos go here",
-"capabilities.gallery_p": "This section is reserved for photos of our work. Photos and names are added once the client agrees, and work the company did not carry out is never shown."
+"capabilities.gallery_p": "This section is reserved for photos of our work. Photos and names are added once the client agrees, and work the company did not carry out is never shown.",
+"suppliers.hero.h1": "Register as a supplier or partner",
+"suppliers.hero.lead": "If your company supplies products or services, send us your details. Our team reviews them and gets back to you; if it fits, we start ordering from you.",
+"suppliers.why_label": "Why register with us",
+"suppliers.why_h2": "A partnership built on documents and review",
+"suppliers.why1_t": "Orders across sectors",
+"suppliers.why1_d": "We buy for our own projects and for clients in the industrial, commercial and hospitality sectors, so we need suppliers ready for each item.",
+"suppliers.why2_t": "One clear review",
+"suppliers.why2_d": "We review the commercial register, tax card and details once; after that the dealing is direct.",
+"suppliers.why3_t": "One point of contact",
+"suppliers.why3_d": "One person follows orders and receipt with you from the first order.",
+"suppliers.cat_label": "Categories",
+"suppliers.cat_h2": "What we buy",
+"suppliers.cat_p": "If your company supplies any of these, register. If your item is not listed, write it in the form.",
+"suppliers.cat_l": [
+"HVAC and refrigeration systems and equipment",
+"Commercial and hotel kitchen equipment",
+"Electrical and mechanical supplies and spare parts",
+"Industrial equipment and spare parts",
+"Fire-fighting equipment and supplies",
+"Building materials and operating materials",
+"Any other item the market needs"
+],
+"suppliers.step_label": "Registration steps",
+"suppliers.step_h2": "From registration to first order",
+"suppliers.step1_t": "Register your details",
+"suppliers.step1_d": "Send the company details, activity and the items you supply from the form.",
+"suppliers.step2_t": "We review the documents",
+"suppliers.step2_d": "We check the commercial register and tax card against the details.",
+"suppliers.step3_t": "Approval",
+"suppliers.step3_d": "After review we come back with the result and add your company to our supplier list.",
+"suppliers.step4_t": "First order",
+"suppliers.step4_d": "We send you orders as projects and clients need them.",
+"suppliers.prep_label": "What to prepare",
+"suppliers.prep_h2": "Documents needed",
+"suppliers.prep_l": [
+"Commercial register",
+"Tax card",
+"List of the products or services you supply",
+"Contact details and the responsible person"
+],
+"suppliers.form_label": "Supplier registration form",
+"suppliers.form_h2": "Company details",
+"suppliers.form_p": "Fill in the details and send them on WhatsApp, or send the same details by email. What you typed stays in the form if you choose email.",
+"suppliers.fld_company": "Company name",
+"suppliers.fld_company_ph": "Registered company name",
+"suppliers.fld_category": "Activity / category",
+"suppliers.fld_other": "If your category is not listed, write it",
+"suppliers.fld_person": "Contact person",
+"suppliers.fld_person_ph": "Name and role",
+"suppliers.fld_phone": "Mobile number",
+"suppliers.fld_phone_ph": "01xxxxxxxxx",
+"suppliers.fld_email": "Email",
+"suppliers.fld_email_ph": "name@company.com",
+"suppliers.fld_city": "City",
+"suppliers.fld_city_ph": "Marsa Matruh",
+"suppliers.fld_cr": "Commercial register no.",
+"suppliers.fld_tax": "Tax card no.",
+"suppliers.fld_products": "Products or services you supply",
+"suppliers.fld_products_ph": "List the items or services briefly",
+"suppliers.submit_wa": "Send the details on WhatsApp",
+"suppliers.submit_mail": "Or send the same details by email",
+"suppliers.form_note": "The details go straight to the company and are not published anywhere.",
+"suppliers.form_ok": "Done, preparing your WhatsApp message. If it does not open, use the email button below.",
+"suppliers.form_err": "Fill in at least the company name and mobile number.",
+"suppliers.alt": "Or call us directly"
 };
 window.KHEDIVE_CFG = {
 "phone": "+20109888170",
 "wa": "20109888170",
+"email": "info@alkhedivi.com",
+"supplierRequired": {
+"ar": "اكتب اسم الشركة ورقم الموبايل على الأقل.",
+"en": "Fill in at least the company name and mobile number."
+},
+"supplierThanks": {
+"ar": "تمام، بنجهّز رسالة الواتساب ببياناتك. لو مفتحتش، استخدم زر الإيميل تحت.",
+"en": "Done, preparing your WhatsApp message. If it does not open, use the email button below."
+},
 "intro": {
 "ar": "طلب عرض سعر من الموقع",
 "en": "Quote request from the website"
@@ -338,6 +417,65 @@ window.KHEDIVE_CFG = {
   }
 
   /* quote form -> WhatsApp */
+
+  /* supplier registration form */
+  var sform = document.getElementById('supplierForm');
+  if (sform) {
+    var mailBtn = document.getElementById('supplierMail');
+    var sok = document.getElementById('supplierOk');
+    var FIELDS = [
+      ['scompany', 'اسم الشركة', 'Company'],
+      ['scat', 'النشاط', 'Activity'],
+      ['sother', 'تصنيف آخر', 'Other category'],
+      ['sperson', 'الشخص المسؤول', 'Contact person'],
+      ['sphone', 'الموبايل', 'Mobile'],
+      ['semail', 'الإيميل', 'Email'],
+      ['scity', 'المدينة', 'City'],
+      ['scr', 'السجل التجاري', 'CR no.'],
+      ['stax', 'البطاقة الضريبية', 'Tax card no.'],
+      ['sproducts', 'البنود', 'Products / services']
+    ];
+    function val(id) { var el = document.getElementById(id); return el ? String(el.value).trim() : ''; }
+    function catText() {
+      var el = document.getElementById('scat');
+      return el && el.options[el.selectedIndex] ? el.options[el.selectedIndex].text : '';
+    }
+    function body(lang) {
+      var head = lang === 'en'
+        ? 'Supplier registration - AL-KHEDIVI General Supplies & Contracting'
+        : 'تسجيل مورد - الخديوي للمقاولات والتوريدات العمومية';
+      var lines = [head, ''];
+      FIELDS.forEach(function (f) {
+        var v = f[0] === 'scat' ? catText() : val(f[0]);
+        if (v) lines.push((lang === 'en' ? f[2] : f[1]) + ': ' + v);
+      });
+      return lines.join('\n');
+    }
+    function syncMail() {
+      var lang = document.documentElement.lang === 'en' ? 'en' : 'ar';
+      if (!mailBtn) return;
+      var subject = lang === 'en' ? 'Supplier registration - AL-KHEDIVI' : 'تسجيل مورد - الخديوي للمقاولات والتوريدات العمومية';
+      mailBtn.setAttribute('href', 'mailto:' + CFG.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body(lang)));
+    }
+    sform.addEventListener('input', syncMail);
+    sform.addEventListener('change', syncMail);
+    syncMail();
+    sform.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var lang = document.documentElement.lang === 'en' ? 'en' : 'ar';
+      if (!val('scompany') || !val('sphone') || !val('sproducts')) {
+        if (sok) { sok.style.display = 'block'; sok.style.background = '#FDECEA'; sok.style.color = '#8A2B12'; sok.textContent = CFG.supplierRequired[lang]; }
+        (!val('scompany') ? document.getElementById('scompany') : (!val('sphone') ? document.getElementById('sphone') : document.getElementById('sproducts'))).focus();
+        return;
+      }
+      var url = 'https://wa.me/' + CFG.wa + '?text=' + encodeURIComponent(body(lang));
+      if (sok) { sok.style.display = 'block'; sok.style.background = ''; sok.style.color = ''; sok.textContent = CFG.supplierThanks[lang]; }
+      syncMail();
+      var w = window.open(url, '_blank');
+      if (!w) window.location.href = url;
+    });
+  }
+
   var form = document.getElementById('quoteForm');
   if (form) form.addEventListener('submit', function (ev) {
     ev.preventDefault();
