@@ -102,7 +102,7 @@ ul{margin:0;padding:0;list-style:none}
 
 /* mobile drawer */
 .drawer{
-  position:fixed;inset:0;z-index:150;background:#fff;overflow-y:auto;
+  position:fixed;inset:0;z-index:150;background:#fff;
   transform:translateY(-100%);transition:transform .28s cubic-bezier(.4,0,.2,1);
   display:flex;flex-direction:column;padding:20px;
 }
@@ -393,24 +393,17 @@ html.js .rv{animation:rvIn .5s ease both}
 .head-ico:hover{background:#0078E4;color:#fff;border-color:#0078E4}
 @media (max-width:420px){.head-ico{width:34px;height:34px}}
 
-@media (max-width:600px){.header-cta{display:none}.head-ico{display:none}}
-@media (max-width:600px){
-  .brand img{width:40px}
-  .brand-ar{font-size:10.6px;letter-spacing:-.35px}
-  .brand-en b{font-size:8.6px;letter-spacing:1.7px}
-  .brand-en i{font-size:6.2px;letter-spacing:.5px}
-  .brand-txt{overflow:hidden}
-}
-@media (max-width:380px){
-  .brand-ar{font-size:9.8px}
-  .brand img{width:36px}
-}
-@media (max-width:600px){
-  .brand-ar{font-size:9.8px;letter-spacing:-.45px}
-  .brand img{width:36px}
-  .header-in{gap:8px}
-}
-@media (max-width:380px){
-  .brand-ar{font-size:9.2px}
-  .brand img{width:32px}
+/* supplier band on home */
+.supplier-band{display:flex;gap:24px;align-items:center;justify-content:space-between;background:#083A60;color:#fff;border-radius:18px;padding:30px 32px}
+.supplier-band h2{color:#fff;font-size:26px;margin:6px 0 8px}
+.supplier-band p{color:#C9DCEB;margin:0;max-width:560px}
+.supplier-band .sec-label{color:#F05400}
+.supplier-band .btn{flex:none}
+@media (max-width:700px){.supplier-band{flex-direction:column;align-items:flex-start;padding:24px}.supplier-band .btn{width:100%;justify-content:center}}
+#supplierMail{justify-content:center}
+
+@media (max-width:600px){.head-ico,.header-cta{display:none}}
+@media (max-width:1300px){
+  .nav a{padding:9px 9px;font-size:14.5px}
+  .head-ico{display:none}
 }
