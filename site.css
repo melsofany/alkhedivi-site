@@ -53,10 +53,10 @@ ul{margin:0;padding:0;list-style:none}
 }
 .site-header.is-solid{box-shadow:0 6px 24px -18px rgba(10,46,74,.45)}
 .header-in{display:flex;align-items:center;gap:14px;height:72px}
-.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex:none}
 .brand img{width:46px;height:auto;flex:none}
 .brand img.brand-lockup{width:auto;height:64px}
-.brand-txt{display:flex;flex-direction:column;gap:2px;line-height:1.15;min-width:0}
+.brand-txt{display:flex;flex-direction:column;gap:2px;line-height:1.15;min-width:0;flex:0 0 auto}
 .brand-short{display:none}
 .brand-ar{font-weight:800;font-size:clamp(11.5px,3.05vw,17.5px);color:var(--navy);white-space:nowrap;letter-spacing:-.2px}
 .brand-en{font-family:var(--font-en);direction:ltr;text-align:start;display:flex;flex-direction:column;line-height:1.18;white-space:nowrap}
